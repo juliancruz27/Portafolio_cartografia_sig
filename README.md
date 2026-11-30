@@ -50,3 +50,11 @@ Colección de productos cartográficos, análisis territoriales y modelamiento e
 * **Objetivo:** Delimitación espacial y caracterización político-administrativa de los municipios que integran la Subregión Cafetera Centro del Cauca (Morales, Cajibío, Piendamó - Tunía, El Tambo, Popayán, Totoró, Timbío, Rosas, Sotará, Puracé y La Sierra), articulada con esquemas de localización multiescalar a nivel departamental y nacional.
 * **Fuentes de Datos:** Instituto Geográfico Agustín Codazzi (IGAC), Federación Nacional de Cafeteros (FNC) e imagen base satelital de Google.
 * **Sistema de Referencia (SRC):** `MAGNA-SIRGAS / Origen Nacional (EPSG:9377)` | **Escala:** 1:100.000.
+---
+
+### Tramo Vial Popayán - Santander de Quilichao (Unidades Funcionales)
+![Tramo Vial Popayán - Santander de Quilichao](mapas/mapa_tramo_vial_popayan_santander_quilichao_uf.jpg)
+
+* **Objetivo:** Representación cartográfica y sectorización del corredor vial Popayán – Santander de Quilichao (68,86 km) mediante sus cuatro Unidades Funcionales (UF1 a UF4), identificando los puntos de abscisado inicial y final junto con los municipios de influencia directa (Popayán, Totoró, Cajibío, Piendamó - Tunía, Caldono y Santander de Quilichao).
+* **Fuentes de Datos:** Instituto Nacional de Vías (INVIAS), Instituto Geográfico Agustín Codazzi (IGAC) e imagen base satelital de Google (XYZ Tiles).
+* **Sistema de Referencia (SRC):** `MAGNA-SIRGAS / Origen Nacional (EPSG:9377)` | **Escala:** 1:71.000.
