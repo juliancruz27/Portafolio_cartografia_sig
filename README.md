@@ -36,7 +36,7 @@ Colección de productos cartográficos, análisis territoriales y modelamiento e
 
 ---
 
-### Mapa de Localización Urbana: Comuna 1 y Área de Estudio (Popayán, Cauca)
+## 3. Mapa de Localización Urbana: Comuna 1 y Área de Estudio (Popayán, Cauca)
 ![Localización Comuna 1 Popayán](mapas/mapa_localizacion_comuna_1_area_de_estudio.png)
 
 * **Objetivo:** Delimitación cartográfica multiescalar (departamento, municipio, comunas y división barrial) para caracterización urbana y delimitación de área de estudio en Popayán.
@@ -44,7 +44,7 @@ Colección de productos cartográficos, análisis territoriales y modelamiento e
 * **Sistema de Referencia (SRC):** `MAGNA-SIRGAS 2018 / Origen-Nacional (EPSG:9377)` | **Escala:** 1:82.000.
 ---
 
-### Zonificación Cafetera: Subregión Centro del Departamento del Cauca
+## 4. Zonificación Cafetera: Subregión Centro del Departamento del Cauca
 ![Zonificación Cafetera Subregión Centro Cauca](mapas/mapa_zonificacion_cafetera_subregion_centro_cauca.jpg)
 
 * **Objetivo:** Delimitación espacial y caracterización político-administrativa de los municipios que integran la Subregión Cafetera Centro del Cauca (Morales, Cajibío, Piendamó - Tunía, El Tambo, Popayán, Totoró, Timbío, Rosas, Sotará, Puracé y La Sierra), articulada con esquemas de localización multiescalar a nivel departamental y nacional.
@@ -52,7 +52,7 @@ Colección de productos cartográficos, análisis territoriales y modelamiento e
 * **Sistema de Referencia (SRC):** `MAGNA-SIRGAS / Origen Nacional (EPSG:9377)` | **Escala:** 1:100.000.
 ---
 
-### Tramo Vial Popayán - Santander de Quilichao (Unidades Funcionales)
+## 5. Tramo Vial Popayán - Santander de Quilichao (Unidades Funcionales)
 ![Tramo Vial Popayán - Santander de Quilichao](mapas/mapa_tramo_vial_popayan_santander_quilichao_uf.jpg)
 
 * **Objetivo:** Representación cartográfica y sectorización del corredor vial Popayán – Santander de Quilichao (68,86 km) mediante sus cuatro Unidades Funcionales (UF1 a UF4), identificando los puntos de abscisado inicial y final junto con los municipios de influencia directa (Popayán, Totoró, Cajibío, Piendamó - Tunía, Caldono y Santander de Quilichao).
